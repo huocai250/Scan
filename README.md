@@ -36,3 +36,4 @@ sudo ./Scan.sh
 
 **作者**：huocai250
 <!-- pair refresh 2026-12-30 -->
+<!-- achievements refresh 2026-12-30 -->
