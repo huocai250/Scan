@@ -35,4 +35,5 @@ sudo ./Scan.sh
 ⭐ 如果对你有帮助，请给个 Star 支持！
 
 **作者**：huocai250
+<!-- pair refresh 2026-12-30 -->
 <!-- achievements refresh 2026-12-30 -->
